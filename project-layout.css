@@ -1,0 +1,107 @@
+#disainimajaka {
+  --copy-top: 163;
+  --heading-space: 70;
+  --body-space: 108;
+  --heading-width: 485;
+  --body-width: 470;
+  --art-left: 710;
+  --art-top: 67;
+  --art-width: 666;
+  --art-height: 463;
+}
+
+#jatkusuutlikkus {
+  --copy-top: 223;
+  --heading-space: 70;
+  --body-space: 86;
+  --heading-width: 485;
+  --body-width: 470;
+  --art-left: 76;
+  --art-top: 63;
+  --art-width: 661;
+  --art-height: 459;
+}
+
+#merbest {
+  --copy-top: 190;
+  --heading-space: 72;
+  --body-space: 108;
+  --heading-width: 525;
+  --body-width: 475;
+  --art-left: 664;
+  --art-top: 43;
+  --art-width: 757;
+  --art-height: 478;
+}
+
+#turundus {
+  --copy-top: 164;
+  --heading-space: 114;
+  --body-space: 119;
+  --heading-width: 485;
+  --body-width: 475;
+  --art-left: 89;
+  --art-top: 82;
+  --art-width: 631;
+  --art-height: 406;
+}
+
+#rimi {
+  --copy-top: 163;
+  --heading-space: 127;
+  --body-space: 108;
+  --heading-width: 543;
+  --body-width: 470;
+  --art-left: 800;
+  --art-top: 100;
+  --art-width: 447;
+  --art-height: 397;
+}
+
+#opilase-tugi {
+  --copy-top: 164;
+  --heading-space: 114;
+  --body-space: 119;
+  --heading-width: 485;
+  --body-width: 475;
+  --art-left: 109;
+  --art-top: 96;
+  --art-width: 631;
+  --art-height: 406;
+}
+
+#flowershower {
+  --copy-top: 180;
+  --heading-space: 71;
+  --body-space: 130;
+  --heading-width: 646;
+  --body-width: 470;
+  --art-left: 781;
+  --art-top: 121;
+  --art-width: 535;
+  --art-height: 357;
+}
+
+#framer {
+  --copy-top: 164;
+  --heading-space: 125;
+  --body-space: 108;
+  --heading-width: 485;
+  --body-width: 475;
+  --art-left: 148;
+  --art-top: 92;
+  --art-width: 466;
+  --art-height: 413;
+}
+
+#adobe {
+  --copy-top: 160;
+  --heading-space: 122;
+  --body-space: 119;
+  --heading-width: 646;
+  --body-width: 470;
+  --art-left: 782;
+  --art-top: 120;
+  --art-width: 504;
+  --art-height: 355;
+}
