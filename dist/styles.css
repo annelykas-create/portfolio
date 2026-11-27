@@ -1,0 +1,276 @@
+@import url("project-layout.css");
+
+@font-face {
+  font-family: Poppins;
+  src: url("assets/poppins-regular.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  container-type: inline-size;
+  color: #000;
+  background: #fff;
+  font-family: Poppins, sans-serif;
+}
+
+h1, h2, p {
+  margin: 0;
+  font-weight: 400;
+}
+
+.frame {
+  --unit: min(1px, 100cqw / 1440);
+  width: min(100%, 1440px);
+  margin-inline: auto;
+}
+
+.intro {
+  min-height: calc(432 * var(--unit));
+  padding-top: calc(41 * var(--unit));
+}
+
+.author {
+  margin-inline: 0 calc(80 * var(--unit));
+  font-size: calc(32 * var(--unit));
+  line-height: 1.369;
+  text-align: right;
+}
+
+.intro h1 {
+  max-width: calc(1152 * var(--unit));
+  margin-block-start: calc(42.192 * var(--unit));
+  margin-inline: calc(115 * var(--unit)) calc(80 * var(--unit));
+  font-size: calc(64 * var(--unit));
+  line-height: .91245;
+}
+
+.project {
+  background: rgb(217 217 217 / 45%);
+}
+
+.project:nth-child(even) {
+  --copy-left: 811;
+  background: rgb(217 217 217 / 15%);
+}
+
+.project-layout {
+  display: grid;
+  min-height: calc(597 * var(--unit));
+}
+
+.project-copy,
+.project-art {
+  grid-area: 1 / 1;
+  place-self: start;
+}
+
+.project-copy {
+  display: grid;
+  grid-template-rows: auto auto auto;
+  justify-items: start;
+  margin-inline-start: calc(var(--copy-left, 144) * var(--unit));
+  margin-block-start: calc(var(--copy-top) * var(--unit));
+}
+
+.project-copy h2 {
+  width: calc(var(--heading-width) * var(--unit));
+  min-height: calc(var(--heading-space) * var(--unit));
+  font-size: calc(36 * var(--unit));
+  line-height: 1.369;
+}
+
+#merbest h2, #turundus h2, #opilase-tugi h2, #framer h2 {
+  line-height: 1.24;
+}
+
+.project-copy p {
+  width: calc(var(--body-width) * var(--unit));
+  min-height: calc(var(--body-space) * var(--unit));
+  font-size: calc(20 * var(--unit));
+  line-height: 1.369;
+}
+
+.view-project,
+.close-preview {
+  border: 0;
+  border-radius: 42px;
+  background: #000;
+  color: #fff;
+  font: inherit;
+  cursor: pointer;
+}
+
+.view-project {
+  width: calc(128 * var(--unit));
+  min-height: calc(37 * var(--unit));
+  font-size: calc(20 * var(--unit));
+  line-height: 1.369;
+}
+
+.view-project:hover, .close-preview:hover {
+  background: #333;
+}
+
+:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
+}
+
+button:focus-visible {
+  outline-color: #111;
+}
+
+.project-art {
+  display: block;
+  width: calc(var(--art-width) * var(--unit));
+  height: calc(var(--art-height) * var(--unit));
+  margin-inline-start: calc(var(--art-left) * var(--unit));
+  margin-block-start: calc(var(--art-top) * var(--unit));
+  object-fit: cover;
+}
+
+.footer {
+  min-height: calc(99 * var(--unit));
+  padding: calc(27 * var(--unit)) calc(144 * var(--unit)) 0;
+}
+
+.footer a {
+  color: inherit;
+  font-size: calc(32 * var(--unit));
+  line-height: 1.369;
+  text-decoration: none;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+}
+
+.project-preview {
+  width: min(900px, calc(100% - 2rem));
+  max-height: calc(100% - 2rem);
+  padding: clamp(1.25rem, 4vw, 2.5rem);
+  border: 0;
+  color: #000;
+  background: #fff;
+}
+
+.project-preview::backdrop {
+  background: rgb(0 0 0 / 63%);
+}
+
+body:has(dialog[open]) {
+  overflow: hidden;
+}
+
+.project-preview form {
+  display: flex;
+  justify-content: end;
+  margin-block-end: .5rem;
+}
+
+.close-preview {
+  width: 2.75rem;
+  height: 2.75rem;
+  font-size: 1.5rem;
+}
+
+.project-preview h2 {
+  font-size: clamp(1.375rem, 3vw, 2rem);
+}
+
+.preview-description {
+  margin-block: .75rem 1.5rem;
+}
+
+.preview-art {
+  display: block;
+  width: 100%;
+  max-height: 66vh;
+  object-fit: contain;
+}
+
+@media (max-width: 800px) {
+  .intro {
+    min-height: auto;
+    padding: 1.5rem 1.5rem 3rem;
+  }
+
+  .author {
+    margin: 0;
+    font-size: 1.125rem;
+  }
+
+  .intro h1 {
+    max-width: 23ch;
+    margin: 2.5rem 0 0;
+    font-size: clamp(2rem, 6vw, 3.5rem);
+    line-height: 1.08;
+  }
+
+  .project-layout {
+    min-height: auto;
+    gap: 1.75rem;
+    padding: 2.5rem 1.5rem;
+  }
+
+  .project-copy, .project-art {
+    grid-area: auto;
+    margin: 0;
+  }
+
+  .project-copy {
+    gap: 1rem;
+  }
+
+  .project-copy h2, .project-copy p {
+    width: auto;
+    min-height: 0;
+  }
+
+  .project-copy h2 {
+    font-size: clamp(1.5rem, 4vw, 2rem);
+  }
+
+  .project-copy p {
+    max-width: 48ch;
+    font-size: 1rem;
+  }
+
+  .view-project {
+    width: 8rem;
+    min-height: 2.75rem;
+    font-size: 1rem;
+  }
+
+  .project-art {
+    width: min(100%, calc(var(--art-width) * 1px));
+    height: auto;
+    aspect-ratio: var(--art-width) / var(--art-height);
+  }
+
+  .footer {
+    min-height: auto;
+    padding: 1.5rem;
+  }
+
+  .footer a {
+    font-size: 1.25rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
